@@ -1,0 +1,86 @@
+[
+  {
+    "order_id": "ORD-1001",
+    "status": "delivered",
+    "placed_at": "2026-11-10",
+    "shipped_at": "2026-11-11",
+    "delivered_at": "2026-11-14",
+    "shipping_method": "standard",
+    "shipping_charged": 0.0,
+    "items": [
+      { "name": "Wireless Headphones", "category": "electronics", "quantity": 1, "unit_price": 79.99 },
+      { "name": "USB-C Cable", "category": "accessory", "quantity": 2, "unit_price": 12.99 }
+    ],
+    "total": 105.97
+  },
+  {
+    "order_id": "ORD-1002",
+    "status": "shipped",
+    "placed_at": "2026-12-05",
+    "shipped_at": "2026-12-06",
+    "delivered_at": null,
+    "estimated_delivery": "2026-12-10",
+    "shipping_method": "express",
+    "shipping_charged": 14.99,
+    "carrier": "SkyExpress",
+    "tracking_number": "TRK-5520917",
+    "items": [
+      { "name": "Smart Watch", "category": "electronics", "quantity": 1, "unit_price": 199.0 }
+    ],
+    "total": 213.99
+  },
+  {
+    "order_id": "ORD-1003",
+    "status": "cancelled",
+    "placed_at": "2026-12-02",
+    "cancelled_at": "2026-12-02",
+    "delivered_at": null,
+    "shipping_method": "standard",
+    "shipping_charged": 4.99,
+    "items": [
+      { "name": "Portable Charger", "category": "accessory", "quantity": 1, "unit_price": 34.99 }
+    ],
+    "total": 39.98,
+    "notes": "Cancelled by the customer within 1 hour of placing the order; refunded in full."
+  },
+  {
+    "order_id": "ORD-1004",
+    "status": "delivered",
+    "placed_at": "2026-10-20",
+    "shipped_at": "2026-10-21",
+    "delivered_at": "2026-10-26",
+    "shipping_method": "standard",
+    "shipping_charged": 4.99,
+    "items": [
+      { "name": "Webcam", "category": "electronics", "quantity": 1, "unit_price": 39.99 }
+    ],
+    "total": 44.98
+  },
+  {
+    "order_id": "ORD-1005",
+    "status": "processing",
+    "placed_at": "2026-12-01",
+    "delivered_at": null,
+    "shipping_method": "standard",
+    "shipping_charged": 0.0,
+    "items": [
+      { "name": "Laptop Stand", "category": "accessory", "quantity": 1, "unit_price": 45.0 },
+      { "name": "Wireless Mouse", "category": "electronics", "quantity": 1, "unit_price": 24.99 }
+    ],
+    "total": 69.99
+  },
+  {
+    "order_id": "ORD-1006",
+    "status": "delivered",
+    "placed_at": "2026-12-01",
+    "shipped_at": "2026-12-02",
+    "delivered_at": "2026-12-05",
+    "shipping_method": "standard",
+    "shipping_charged": 0.0,
+    "items": [
+      { "name": "Smart Speaker", "category": "electronics", "quantity": 1, "unit_price": 129.0 },
+      { "name": "Speaker Wall Mount", "category": "accessory", "quantity": 1, "unit_price": 14.99 }
+    ],
+    "total": 143.99
+  }
+]
